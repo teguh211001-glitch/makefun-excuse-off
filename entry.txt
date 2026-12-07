@@ -1,0 +1,1 @@
+The migration ran exactly as written at 03:00; production simply declined to participate. I have opened a ticket with reality and will update you when it responds.
